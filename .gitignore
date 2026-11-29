@@ -1,0 +1,31 @@
+# Build di STM32CubeIDE
+**/Debug/
+**/Release/
+*.elf
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# Workspace e file locali di Eclipse/CubeMX
+.metadata/
+*.ser
+.mxproject.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# File temporanei / doppioni non necessari nel repository
+_build_check.tgz
+Claude outputs/
+firmware/
+*.zip
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store

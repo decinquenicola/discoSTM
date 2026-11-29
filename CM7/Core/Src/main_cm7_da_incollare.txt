@@ -1,0 +1,33 @@
+/*
+ * Cosa aggiungere a  <Progetto>_CM7/Core/Src/main.c  (generato da CubeMX).
+ * Incolla SOLO dentro le sezioni USER CODE, così CubeMX non le cancella
+ * quando rigeneri il codice.
+ */
+
+/* USER CODE BEGIN Includes */
+#include "visualizer.h"
+/* USER CODE END Includes */
+
+/* ... dentro main(), dopo tutte le MX_xxx_Init() ... */
+
+  /* USER CODE BEGIN 2 */
+  vis_init(&huart3, &hi2c1, &htim1, &htim4);
+  /* USER CODE END 2 */
+
+  /* Infinite loop */
+  /* USER CODE BEGIN WHILE */
+  while (1)
+  {
+    /* USER CODE END WHILE */
+
+    /* USER CODE BEGIN 3 */
+    vis_task();
+  }
+  /* USER CODE END 3 */
+
+/*
+ * Nomi degli handle: se in CubeMX hai usato periferiche diverse
+ * (es. I2C2 invece di I2C1) cambia i nomi qui sopra di conseguenza.
+ * Non serve nient'altro: le callback HAL (UART RX, I2C TX) sono già
+ * implementate in visualizer.c e ssd1306.c.
+ */
