@@ -124,4 +124,5 @@ Prima di avviare lo script chiudi i terminali seriali aperti (anche quello di Cu
 
 ## Licenze
 
+Il codice del progetto è rilasciato con licenza MIT (vedi LICENSE).
 I driver in `Drivers/` (HAL, CMSIS, BSP) sono di STMicroelectronics e ARM e mantengono le loro licenze (vedi i `LICENSE.txt` nelle rispettive cartelle).
